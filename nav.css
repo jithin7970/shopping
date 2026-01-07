@@ -1,0 +1,66 @@
+*{
+    font-family: cursive;
+    margin:0%;
+    
+}
+
+.bod{
+    background-image: radial-gradient( circle farthest-corner at 0.9% 98%,  rgba(2,175,184,1) 0%, rgba(2,32,45,1) 92.1% );
+    width: 100vw;
+    height: 100vh;
+}
+
+nav img{
+    height: 25px;   
+    width: auto;
+    align-self: center;
+    margin-left: 0.6%;
+}
+nav{
+    background-color: #faf5f5;
+    border: 1px solid black;
+    height:45px;
+    display: flex;
+    /* justify-content: start; */
+    top: 0%;
+    align-items: center;
+    /* position: sticky; */
+    position: fixed;
+    width: 100vw;
+}
+nav a{
+    color:#111827;
+    text-decoration: none;
+    font-weight: 900;
+    font-size: 19px;
+    margin-left: 1.2%;
+}
+nav a:hover{
+    color: #2563EB;
+}
+nav button{
+    margin-left: 25%;
+    border: none;
+    width: 150px;
+    background-image: radial-gradient( circle farthest-corner at 0.9% 98%,  rgba(2,175,184,1) 0%, rgba(2,32,45,1) 92.1% );
+    font-size: 18px;
+    border-radius: 10px;
+    padding: 7px 10px;
+    justify-self: end;
+    
+}
+nav button a:hover{
+    color:rgb(0, 38, 91) ;
+}
+
+nav button a{
+    color: white;
+}
+
+/* #kids{
+    
+    position: relative;
+    top: 40px;
+    margin-left: 100px;
+    background-color: red;
+} */

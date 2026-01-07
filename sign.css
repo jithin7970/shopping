@@ -1,0 +1,76 @@
+body{
+    background-image: radial-gradient( circle farthest-corner at 17.6% 50.7%,  rgba(25,0,184,1) 0%, rgba(0,0,0,1) 90% );
+}
+form{
+    background-image: linear-gradient( 135deg, #ABDCFF 10%, #0396FF 100%);
+    width: 500px;
+    height: 510px;
+    border:2px solid rgb(41, 96, 215);
+    display: flex;
+    flex-direction: column;
+    justify-self: center;
+    margin-top: 4%;
+    box-shadow: 5px 8px 10px rgb(23, 155, 249);
+}
+
+form label{
+    margin-top: 3%;
+    margin-left:1% ;
+    font-size: large;
+}
+
+form h1{
+    align-self: center;
+}
+
+#check{
+    scale: 1.2;
+    width: auto;
+    align-self: self-start;
+    margin: 0%;
+    margin-top: 2%;
+    margin-left: 1%;
+}
+
+
+form input{
+    width: 470px;
+    margin-left:1%;
+    border-radius: 5px;
+    border: 1px solid black;
+    background-color: #F0F8FF;
+    padding:1%; 
+}
+
+
+
+form button{
+    border-radius: 9px;
+    border: 1px solid blue;
+    width: 460px;
+    align-self: center;
+    padding: 7px 10px;
+    background-color: blue;
+    color: aliceblue;
+    font-size: 16px;
+    margin-top: 2%;
+}
+
+form button:hover{
+    background: #14148b;
+    color: aliceblue;
+}
+
+form input:focus{
+    outline-color: rgb(215, 19, 19);
+    border: red;
+}
+
+form input::placeholder{
+    font-size: 14px;
+    color:#002D62;
+}
+
+div > input{
+    accent-color: red;
+}
